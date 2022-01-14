@@ -8,9 +8,9 @@ Prepare for the course by setting up the required repository, wiki, and Docker c
 
 <br>
 
-== Progress ==
+== Procedure ==
 
-;Set up repo and wiki
+;Set up repository and wiki
 : 1. A GitHub issue containing my username was submitted in the bcb420-2022/Student_Wiki repository. This allowed for the creation of my own GitHub repository in the bcb420-2022 organization.
 : 2. Once the repository was created, I set up my student wiki page which contains info about myself and links to each of my journal entries.
 : 3. I added my wiki and repository links to the wiki page of the bcb420-2022/Student_Wiki repository.
@@ -24,8 +24,18 @@ Prepare for the course by setting up the required repository, wiki, and Docker c
 
 <br>
 
-== Conclusion and outlook ==
+== Results ==
 
+;Set up repository and wiki
+: My repository was quickly set up after the GitHub issue was submitted, and I created the wiki page with no issues.
+
+<br>
+
+;Download and install docker
+
+<br>
+
+== Conclusion and outlook ==
 
 <br>
 
