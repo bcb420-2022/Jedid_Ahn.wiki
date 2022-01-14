@@ -40,7 +40,7 @@ Prepare for the course by setting up the required repository, wiki, and Docker c
 <br>
 
 == Conclusion and outlook ==
-
+The process for setting up my GitHub repository, wiki, and first journal entry were straightforward because of previous experience in BCH441. Once I installed Docker and learned how it works, I’m curious to learn more as to the differences between Docker and the packrat R package, which is also used for reproducible science.
 
 <br>
 
