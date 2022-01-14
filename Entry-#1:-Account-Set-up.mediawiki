@@ -1,0 +1,26 @@
+== Objective ==
+Prepare for the course by setting up the required repository, wiki, and Docker container.
+
+<b>Time estimated:</b> 1 h <br>
+<b>Time taken</b> xx h <br>
+<b>Date started:</b> 2017-01-11 <br>
+<b>Date completed:</b> 2017-01-14
+
+<br>
+
+== Progress ==
+
+;Set up repo and wiki
+: 1. A GitHub issue containing my username was submitted in the bcb420-2022/Student_Wiki repository. This allowed for the creation of my own GitHub repository in the bcb420-2022 organization.
+: 2. Once the repository was created, I set up my student wiki page which contains info about myself and links to each of my journal entries.
+: 3. I added my wiki and repository links to the wiki page of the bcb420-2022/Student_Wiki repository.
+
+<br>
+
+;Download and install docker
+: Notes ...
+
+<br>
+
+== Conclusion and outlook ==
+
