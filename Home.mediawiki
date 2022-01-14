@@ -1,4 +1,9 @@
-Hi, my name is Jed and welcome to my BCB420 wiki homepage. I'm in my last year of studies specializing in BCB and majoring in CS.
+== Jedid (Jed) Ahn ==
+Bioinformatics & Computational Biology Specialist, Computer Science Major, Year 4 <br>
+:Email: [mailto:jedid.ahn@mail.utoronto.ca jedid.ahn@mail.utoronto.ca]
+
+<br>
 
 == Journal Entries ==
 
+[https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%231:-Account-Set-up Entry #1: Account Set up]
