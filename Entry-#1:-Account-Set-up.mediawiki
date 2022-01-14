@@ -18,9 +18,19 @@ Prepare for the course by setting up the required repository, wiki, and Docker c
 <br>
 
 ;Download and install docker
-: Notes ...
+: 1. I downloaded the Docker Desktop Installer.
+: 2. To set it up on my Windows 10 laptop, I had to enable virtualization through BIOS (requiring one system restart) as well as download the Linux kernel update package (requiring a second system restart).
+: 3. 
 
 <br>
 
 == Conclusion and outlook ==
 
+
+<br>
+
+== References ==
+
+Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology. Chapter 2 Installing R and RStudio. Retrieved January 14, 2022, from https://bcb420-2021.github.io/R_basics/r-install.html 
+
+Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology. Chapter 3 Your Course Journal. Retrieved January 14, 2022, from https://bcb420-2022.github.io/General_course_prep/journal.html 
