@@ -17,10 +17,12 @@ Prepare for the course by setting up the required repository, wiki, and Docker c
 
 <br>
 
-;Download and install docker
+;Download, install, and set up docker
 : 1. I downloaded the Docker Desktop Installer.
 : 2. To set it up on my Windows 10 laptop, I had to enable virtualization through BIOS (requiring one system restart) as well as download the Linux kernel update package (requiring a second system restart).
-: 3. 
+: 3. I created a new directory called BCB420_code in my Documents folder.
+: 4. I created the new image and container from the BCB420 Dockerfile by navigating to the directory and then using the following line in Windows Power shell: 
+ docker run -e PASSWORD= changeit --rm  -v ${PWD}:/home/rstudio/projects -p 8787:8787  risserlin/bcb420-base-image:winter2022
 
 <br>
 
@@ -31,7 +33,8 @@ Prepare for the course by setting up the required repository, wiki, and Docker c
 
 <br>
 
-;Download and install docker
+;Download, install, and set up docker
+: 
 
 <br>
 
