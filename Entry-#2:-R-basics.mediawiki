@@ -1,18 +1,17 @@
 == Objective ==
-Note 1
+Learn the basics of docker and brush up on the inner workings of RStudio and R syntax in preparation for the quiz.
 
-<b>Time estimated:</b> h <br>
+<b>Time estimated:</b> 2 h <br>
 <b>Time taken:</b> h <br>
-<b>Date started:</b> 2017-01-11 <br>
-<b>Date completed:</b> 2017-01-11
+<b>Date started:</b> 2017-01-22 <br>
+<b>Date completed:</b> 
 
 <br>
 
 == Procedure ==
 
-;Note 1
-: 1. Bullet point 1
-: 2. Bullet point 2
+;Going through unit 2 notebook
+: 1. I went through each section of the unit 2 notebook at https://bcb420-2022.github.io/R_basics/index.html, while making notes here and completing each task along the way.
 
 <br>
 
