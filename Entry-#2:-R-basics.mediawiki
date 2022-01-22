@@ -43,6 +43,22 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 
 <br>
 
+;R scalars and vectors
+: 1. Any non-zero number in as.logical(num) returns true. If num is non-numeric, NA is returned instead.
+: 2. Assigning a number to a variable is always stored as floating point value. If numbers are generated from a range operator (e.g. 1:2), they are stored as integer values instead.
+: 3. Elements of a vector will be coerced silently into the same type (character) if you mix element types.
+: 4. Negative indices omit elements. e.g. myVec[-(1:4)] omits the first four elements.
+: 5. Can't retrieve elements more than once with logical vector indices, unlike with index vectors.
+: 6. (1:20)[c(TRUE, FALSE)] returns ##  [1]  1  3  5  7  9 11 13 15 17 19.
+: 7. Can add values to any index in a vector, as R will fill the intermediary spots with NA.
+: 8. Most basic way to define matrix rows and columns is to use the dim() function and specify the size of each dimension.
+
+<br>
+
+; Data frames
+: 1.
+
+
 == Conclusion and outlook ==
 
 
