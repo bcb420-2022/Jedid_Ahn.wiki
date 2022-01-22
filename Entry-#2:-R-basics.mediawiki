@@ -1,5 +1,5 @@
 == Objective ==
-Learn the basics of docker and brush up on the inner workings of RStudio and R syntax in preparation for the quiz.
+Learn the basics of docker and brush up on the inner workings of RStudio and R syntax in preparation for the quiz. Since I am proficient using R and RStudio, I will only write notes of idioms and code chunks that I was unfamiliar with.
 
 <b>Time estimated:</b> 2 h <br>
 <b>Time taken:</b> h <br>
