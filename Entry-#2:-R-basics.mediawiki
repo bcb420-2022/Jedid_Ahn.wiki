@@ -22,11 +22,24 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 : 3. Multiple containers derived from the same image can be run on a Docker server. The image itself is built from a Dockerfile.
 : 4. Creating a volume allows for mapping of a drive on the host system to a drive on the container. Any files on the container will remain accessible on one's own computer even after the container is turned off.
 
+<br>
+
 ;Working with R
 : 1. R uses forward slashes rather than backslashes for specifying paths due to the use of escape characters.
 : 2. ~ (tilde) is shorthand for the directory where R was installed, and not the user's home directory.
 : 3. .Rprofile is a special R script that is executed automatically on startup and stored in the user's home directory. It is used for setting the working directory, add often used libraries, and add preloaded functions.
 : 4. Never save the workspace when quitting R as best practice.
+
+<br>
+
+;Basics of R syntax
+: 1. %% is modulo while %/% is integer division.
+: 2. Camel case style variable naming preferred.
+
+;Task 12
+: 1. To check whether lastNum is less than 6 or greater than 10: <b>lastNum < 6 || lastNum > 10</b>
+: 2. To check whether lastNum is in the interval [10, 20): <b>lastNum >= 10 && lastNum < 20</b>
+: 3. To output TRUE if the following operation gives 2: <b>((((lastNum / 7) - (((lastNum / 7) * 10) %/% 1) / 10) * 100) %/% 1)^(1/3) == 2</b>
 
 <br>
 
