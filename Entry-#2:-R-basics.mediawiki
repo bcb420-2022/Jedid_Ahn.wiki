@@ -10,15 +10,17 @@ Learn the basics of docker and brush up on the inner workings of RStudio and R s
 
 == Procedure ==
 
-;Going through unit 2 notebook
-: 1. I went through each section of the unit 2 notebook at https://bcb420-2022.github.io/R_basics/index.html, while making notes here and completing each task along the way.
+I went through each section of the unit 2 notebook at https://bcb420-2022.github.io/R_basics/index.html, while making notes here and completing each task along the way.
 
 <br>
 
 == Results ==
 
-;Note 1
-: 
+;Docker notes
+: 1. Docker is a container platform similar to a VM.
+: 2. A container is an instance of an image, while an image is built on a set of instructions consisting of the OS, installed programs, and packages.
+: 3. Multiple containers derived from the same image can be run on a Docker server. The image itself is built from a Dockerfile.
+: 4. Creating a volume allows for mapping of a drive on the host system to a drive on the container. Any files on the container will remain accessible on one's own computer even after the container is turned off.
 
 <br>
 
