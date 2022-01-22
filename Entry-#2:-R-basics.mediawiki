@@ -55,8 +55,10 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 
 <br>
 
-; Data frames
-: 1.
+; Data frames, Task 17
+: 1. The rowname of the new row of plasmidData is now "1". It should be "pMAL-p5x". Fix this. <b>rownames(plasmidData)[4] <- plasmidData$Name[4]</b>
+
+<br>
 
 
 == Conclusion and outlook ==
