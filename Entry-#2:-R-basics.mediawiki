@@ -1,7 +1,7 @@
 == Objective ==
-Learn the basics of docker and brush up on the inner workings of RStudio and R syntax in preparation for the quiz. Since I am proficient using R and RStudio, I will only write notes of idioms and code chunks that I was unfamiliar with.
+Learn optimal R coding syntax and what code to avoid when writing scripts.
 
-<b>Time estimated:</b> 2 h <br>
+<b>Time estimated:</b> 1 h <br>
 <b>Time taken:</b> h <br>
 <b>Date started:</b> 2017-01-22 <br>
 <b>Date completed:</b> 
@@ -123,91 +123,6 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
   countVec <- c(countVec, "Lift Off!")
   return (countVec)
  }
-
-<br>
-
-; R coding style
-The following points are my biggest takeaways from the wiki page:
-
-; 1. General
-: • Use = only when passing values into the arguments of functions.
-: • Global constants should be declared at the beginning of code, in all capital letters.
-: • Use (i for seq(along = x)) rather than (i in 1:length(x)) to account for x = NULL scenarios.
-: • Always use <package>::<function>() syntax.
-: • 80 characters max per line.
-: • No more than 1 expression per line.
-: • DON'T REPEAT CODE: Create a general function instead.
-: • Loops and conditionals should not go more than 3 levels deep.
-: • Always end code in a script with an # [END] comment.
-
-<br>
-
-; 2. Don't change global state
-: • Don't use global assignment operator <<-
-: • Don't use set.seed()
-: • Don't use save() and load(), use writeRDS() and readRDS() instead. readRDS() allows for variable assignment while load() does not.
- aThing <- 1
- save(aThing, file = "savedAthing.rds")
- myNewThing <- readRDS("savedAthing.rds")
-
-<br>
-
-; 3. Documentation and code readability
-: • Scripts should include headers that state purpose, author, date, and version information, while also noting potential bugs and issues.
-: • Use roxygen2 package to create function documentation.
-: • Use separator comments such as # --- SECTION ----------------- to separate unrelated code blocks.
-: • Use parentheses to define priority explicitly.
-: • Single line if statements should still include braces {}.
-
-<br> 
-; 4. Spaces
-: Good syntax examples
-: • if (silent) { ...
-: • print(1 / 3, digits = 10)
-: • if (! id %in% IDs) { ...'
-: • expressionProfiles[ , 1:3]
-
-<br>
-
-; 5. Variable naming
-: • Use camelCase rather than dot.style or snake_case.
-: • Don't abbreviate words in function and variable names. (e.g. initializeTable(), not initTable())
-: • Don't use c and df as variable names because of their respective functions c() and df().
-: • Use boolean variable names like isValid, hasNeighbour, etc. Then if (<boolean variable> == TRUE) syntax isn't required.
-
-<br> 
-
-; 6. Sample conditional: Make false behaviour explicit.
- if (a > b) {
-   tmp <- b
-   b <- a
-   a <- tmp
- } else {
-   ;         # does nothing
- }
-
-<br> 
-
-; 7. Sample indentation style
- if (length(x) > 1) {
-   perm <- sample(x)
- } else if (length(x) > 0) {
-  perm <- x
- } else  {
-   perm <- NULL
- }
-
-<br>
-
-; 8. Loops, functions, and efficiency
-: • Use seq_along() and not length() to compute range of index variables. length(NULL) is 0 while seq_along(NULL) is NULL.
-: • Incorrect: for (idx in 1:length(myVector)) {
-: • Correct: for (idx in seq_along(myVector)) { ...
-: • Explicitly assign variables to function arguments regardless of default values. e.g. sort(x, decreasing = FALSE)
-: • Functions should always explicitly return values. Use `return(invisible(NULL))` if no values need to be returned.
-: • Return only from the end of a function.
-: • Create a whole structure with empty values rather than grow a data structure dynamically using c(), rbind(), and cbind().
-: • Don't be afraid to use a for loop rather than apply statements such as `lapply()` and `sapply()`.
 
 <br>
 
