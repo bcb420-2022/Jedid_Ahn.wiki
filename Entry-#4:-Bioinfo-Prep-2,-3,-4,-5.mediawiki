@@ -63,6 +63,7 @@ I went through chapters 2, 3, 4, and 5 of the unit 1 notebook at https://bcb420-
 <br>
 
 == Conclusion and outlook ==
+The field of bioinformatics revolves around more than just simple data analysis. Rather, a bioinformatician has to think about multiple factors including the abstraction they want to structure, how their data will be stored, and which database to use. In addition, they should be an expert in multiple domains including the use of XML and JSON, the manipulation of SQL databases, and how to navigate through NCBI.
 
 <br>
 
