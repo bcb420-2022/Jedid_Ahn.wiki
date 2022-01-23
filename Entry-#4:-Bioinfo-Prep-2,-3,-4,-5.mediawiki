@@ -56,7 +56,9 @@ I went through chapters 2, 3, 4, and 5 of the unit 1 notebook at https://bcb420-
 <br>
 
 ; Bioinformatics databases
-: 1.
+: 1. A database is a layered system of components to store, update, and retrieve information.
+: 2. Primary databases are archives of experimental results. Examples include GenBank, dbEST, PDB, and PubMed.
+: 3. Secondary databases curate compilations and interpretations. Examples include SwissProt, RefSeq, UniGene, PDBsum, KEGG, and OMIM.
 
 <br>
 
