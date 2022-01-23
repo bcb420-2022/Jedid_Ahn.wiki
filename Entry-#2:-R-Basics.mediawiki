@@ -133,3 +133,5 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 
 == References ==
 
+Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology
+R - Basics. Retrieved January 22, 2022, from https://bcb420-2022.github.io/R_basics/
