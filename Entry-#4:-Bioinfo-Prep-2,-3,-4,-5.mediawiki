@@ -1,0 +1,37 @@
+== Objective ==
+Learn introductory bioinformatics concepts in preparation for the upcoming Week 3 quiz.
+
+<b>Time estimated:</b> 3 h <br>
+<b>Time taken:</b>  h <br>
+<b>Date started:</b> 2017-01-12 <br>
+<b>Date completed:</b> 
+
+<br>
+
+== Procedure ==
+I went through chapters 2, 3, 4, and 5 of the unit 1 notebook at https://bcb420-2022.github.io/Bioinfo_Basics/index.html, while making notes here. The chapters are the following.
+
+;Chapters
+: 2. Abstractions for Bioinformatics
+: 3. Storing Data
+: 4. Bioinformatics Databases
+: 5. The NCBI Database and Services
+
+<br>
+
+== Results ==
+
+;Abstractions for Bioinformatics
+: 1. Abstracting biology means to create concepts which map to biological entities in a meaningful way. However, the abstraction is not the biology itself but rather the mapping.
+: 2. To create an abstraction, one has to ask themselves what is fundamental and essential?
+: 3. All possibilities have to be considered.
+
+<br>
+
+== Conclusion and outlook ==
+
+<br>
+
+== References ==
+
+Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology Bioinfo - Basics. Retrieved January 23, 2022, from https://bcb420-2022.github.io/Bioinfo_Basics/
