@@ -23,7 +23,6 @@ The following points are my biggest takeaways from the wiki page:
 ; 1. General
 : • Use = only when passing values into the arguments of functions.
 : • Global constants should be declared at the beginning of code, in all capital letters.
-: • Use (i for seq(along = x)) rather than (i in 1:length(x)) to account for x = NULL scenarios.
 : • Always use package::function() syntax.
 : • 80 characters max per line.
 : • No more than 1 expression per line.
