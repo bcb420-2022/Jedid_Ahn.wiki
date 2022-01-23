@@ -41,6 +41,16 @@ I went through chapters 2, 3, 4, and 5 of the unit 1 notebook at https://bcb420-
 : 5. Taxonomy (BE) as hierarchy (ABS).
 : 6. Evolutionary relationship (BE) as a tree (ABS).
 
+;Storing Data
+: 1. Options are flat file formats and structured data grammars. In flat file, we have ad-hoc rules that identify the semantics of individual lines.
+: 2. Biological flat file formats include FASTA, GenBank Flat File (GBFF), PDB files, and BLAST output files.
+: 3. In FASTA, the ad-hoc rule is lines starting with > are headers while the following lines contain the data.
+: 4. Data grammars solve parsing issues of flat files, and is a language for storing data. Parsing in data grammars is rule based and not ad-hoc.
+: 5. Examples include ASN.1 and XML.
+: 6. XML is a self-describing data format, however, regular expressions aren't guaranteed to be able to parse XML.
+: 7. JSON is another popular data grammar for formatting key value pairs.
+: 8. Don't use spreadsheets and Excel for data analysis.
+
 <br>
 
 == Conclusion and outlook ==
