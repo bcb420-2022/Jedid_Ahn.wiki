@@ -1,10 +1,10 @@
 == Objective ==
 Learn optimal R coding syntax and what code to avoid when writing scripts.
 
-<b>Time estimated:</b> 2 h <br>
-<b>Time taken:</b> h <br>
+<b>Time estimated:</b> 30 min <br>
+<b>Time taken:</b> 30 min <br>
 <b>Date started:</b> 2017-01-22 <br>
-<b>Date completed:</b> 
+<b>Date completed: 2017-01-22</b> 
 
 <br>
 
