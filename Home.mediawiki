@@ -12,3 +12,5 @@ Bioinformatics & Computational Biology Specialist, Computer Science Major, Year 
 
 [https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%233:-R-Coding-Style Entry #3: R Coding Style]
 
+[https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%234:-Bioinfo-Prep-2,-3,-4,-5 Entry #4: Bioinfo Prep 2, 3, 4, 5]
+
