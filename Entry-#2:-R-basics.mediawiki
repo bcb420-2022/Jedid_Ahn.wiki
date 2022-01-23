@@ -98,6 +98,34 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 
 <br>
 
+<br>
+
+; R functions, Task 24
+: 1. Use seq() to generate a sequence of integers from -5 to 3. Pass arguments in default order, don't use argument names.
+ seq(-5, 3)
+: 2. Use seq() to generate a sequence of numbers from -2 to 2 in intervals of 1/3. This time, use argument names.
+  seq(from = -2, to = 2, by = 1/3)
+: 3. Use seq() to generate a sequence of 30 numbers between 1 and 100.
+ seq(length.out = 30, to = 100, from = 1)
+
+<br>
+
+; R functions, Task 25
+: countdown
+
+ countdown <- function(num){
+  start <- num
+  countVec <- as.character(num)
+  while (start > 0){
+   start <- start - 1
+   countVec <- c(countVec, start)
+  }
+  countVec <- c(countVec, "Lift Off!")
+  return (countVec)
+ }
+
+<br>
+
 == Conclusion and outlook ==
 
 
