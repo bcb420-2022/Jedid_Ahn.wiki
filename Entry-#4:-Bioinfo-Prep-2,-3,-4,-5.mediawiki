@@ -24,7 +24,21 @@ I went through chapters 2, 3, 4, and 5 of the unit 1 notebook at https://bcb420-
 ;Abstractions for Bioinformatics
 : 1. Abstracting biology means to create concepts which map to biological entities in a meaningful way. However, the abstraction is not the biology itself but rather the mapping.
 : 2. To create an abstraction, one has to ask themselves what is fundamental and essential?
-: 3. All possibilities have to be considered.
+: 3. Need to specify purpose before thinking about how best to abstract as there could be many possible abstractions.
+: 4. Working with abstractions implies manipulation of representation and not manipulation of biological entity.
+
+;Examples of abstractions
+: 1. Representation of molecular property
+: 2. Description of function or role
+: 3. Abstract label
+
+;Commonly used abstractions
+: 1. Polymer (BE) as 20 letter AA code (ABS).
+: 2. Molecular conformation (BE) as XYZ coordinates (ABS).
+: 3. Molecular interactions (BE) as Node-Edge graphs (ABS).
+: 4. Function (BE) as directed acyclic graph (ABS).
+: 5. Taxonomy (BE) as hierarchy (ABS).
+: 6. Evolutionary relationship (BE) as a tree (ABS).
 
 <br>
 
