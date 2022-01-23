@@ -55,7 +55,7 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 : 3. Elements of a vector will be coerced silently into the same type (character) if you mix element types.
 : 4. Negative indices omit elements. e.g. myVec[-(1:4)] omits the first four elements.
 : 5. Can't retrieve elements more than once with logical vector indices, unlike with index vectors.
-: 6. (1:20)[c(TRUE,FALSE)] returns ##  [1]  1  3  5  7  9 11 13 15 17 19.
+: 6. If the logical vector is shorter than its target, it is "recycled" to the full length. <b>(1:20)[c(TRUE,FALSE)] returns ##  [1]  1  3  5  7  9 11 13 15 17 19.</b>
 : 7. Can add values to any index in a vector, as R will fill the intermediary spots with NA.
 
 : 8. Functions such as sample(), seq(), diag(), and runif() substitute a range when their input consists of a vector of length 1.
