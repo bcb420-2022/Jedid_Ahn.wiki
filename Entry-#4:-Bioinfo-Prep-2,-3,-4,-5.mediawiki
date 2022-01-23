@@ -23,9 +23,10 @@ I went through chapters 2, 3, 4, and 5 of the unit 1 notebook at https://bcb420-
 
 ;Abstractions for Bioinformatics
 : 1. Abstracting biology means to create concepts which map to biological entities in a meaningful way. However, the abstraction is not the biology itself but rather the mapping.
-: 2. To create an abstraction, one has to ask themselves what is fundamental and essential?
-: 3. Need to specify purpose before thinking about how best to abstract as there could be many possible abstractions.
-: 4. Working with abstractions implies manipulation of representation and not manipulation of biological entity.
+: 2. Need to specify purpose before thinking about how best to abstract as there could be many possible abstractions.
+: 3. Working with abstractions implies manipulation of representation and not manipulation of biological entity.
+: 4. To structure an abstraction, <i>labels</i> need to be defined and <i>relationships</i> need to be structured.
+: 5. Ontology is a set of terms (from controlled vocabulary) + set of relationships between them.
 
 ;Examples of abstractions
 : 1. Representation of molecular property
