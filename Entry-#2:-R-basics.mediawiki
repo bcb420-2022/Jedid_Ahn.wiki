@@ -90,6 +90,14 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 
 <br>
 
+; R control structures
+: 1. seq_along() builds a vector of indices over its argument.
+ for (i in seq_along(my_vec)) { }
+
+: 2. seq_along(empty_vec) returns ## integer(0).
+
+<br>
+
 == Conclusion and outlook ==
 
 
