@@ -4,7 +4,7 @@ Learn optimal R coding syntax and what code to avoid when writing scripts.
 <b>Time estimated:</b> 30 min <br>
 <b>Time taken:</b> 30 min <br>
 <b>Date started:</b> 2017-01-22 <br>
-<b>Date completed: 2017-01-22</b> 
+<b>Date completed:</b> 2017-01-22
 
 <br>
 
