@@ -8,4 +8,7 @@ Bioinformatics & Computational Biology Specialist, Computer Science Major, Year 
 
 [https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%231:-Account-Set-up Entry #1: Account Set up]
 
-[https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%232:-R-basics Entry #2: R basics]
+[https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%232:-R-Basics Entry #2: R Basics]
+
+[https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%233:-R-Coding-Style Entry #3: R Coding Style]
+
