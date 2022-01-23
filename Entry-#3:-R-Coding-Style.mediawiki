@@ -108,3 +108,7 @@ It is important to use proper R coding style to keep code elegant, simple, and e
 <br>
 
 == References ==
+
+Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology. Chapter 15 R Coding Style. Retrieved January 22, 2022, from https://bcb420-2022.github.io/R_basics/r-code-style.html
+
+Ahn, Jedid. (2021, October 07). BCH441 Course Journal: 2.3 R coding style. http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Jedid_Ahn/Journal#2.3_R_coding_style
