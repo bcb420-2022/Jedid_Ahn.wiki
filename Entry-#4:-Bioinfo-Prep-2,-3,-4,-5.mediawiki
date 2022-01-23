@@ -26,7 +26,10 @@ I went through chapters 2, 3, 4, and 5 of the unit 1 notebook at https://bcb420-
 : 2. Need to specify purpose before thinking about how best to abstract as there could be many possible abstractions.
 : 3. Working with abstractions implies manipulation of representation and not manipulation of biological entity.
 : 4. To structure an abstraction, <i>labels</i> need to be defined and <i>relationships</i> need to be structured.
-: 5. Ontology is a set of terms (from controlled vocabulary) + set of relationships between them.
+: 5. Use controlled vocabularies for labelling. 2 approaches: numerically controlled vocabulary (ideal solution) and synonym constrained vocabulary.
+: 6. Numerically controlled vocabulary: A defined number that uniquely represents the item.
+: 7: Synonym constrained vocabulary: Utilize only one form of the string in a database.
+: 8. Ontology is a set of terms (from controlled vocabulary) + set of relationships between them.
 
 ;Examples of abstractions
 : 1. Representation of molecular property
@@ -57,8 +60,8 @@ I went through chapters 2, 3, 4, and 5 of the unit 1 notebook at https://bcb420-
 
 ; Bioinformatics databases
 : 1. A database is a layered system of components to store, update, and retrieve information.
-: 2. Primary databases are archives of experimental results. Examples include GenBank, dbEST, PDB, and PubMed.
-: 3. Secondary databases curate compilations and interpretations. Examples include SwissProt, RefSeq, UniGene, PDBsum, KEGG, and OMIM.
+: 2. Primary databases are archives of experimental results. Examples include GenBank (nucleic acid sequences), dbEST (mRNA fragments), PDB (macromolecular structure), and PubMed (publications).
+: 3. Secondary databases curate compilations and interpretations. Examples include SwissProt (protein sequence + annotation), RefSeq (non-redundant annotated set of sequences at GenBank), UniGene (EST clusters), PDBsum (structure annotations), KEGG (curated pathways from review articles), and OMIM (genetic disease reviews).
 
 <br>
 
