@@ -34,7 +34,8 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 
 ;Basics of R syntax
 : 1. %% is modulo while %/% is integer division.
-: 2. Camel case style variable naming preferred.
+: 2. Default R constants such as pi can be overwritten, so be careful!
+: 3. Camel case style variable naming preferred.
 
 ;Task 12
 : 1. To check whether lastNum is less than 6 or greater than 10.
@@ -56,7 +57,14 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 : 5. Can't retrieve elements more than once with logical vector indices, unlike with index vectors.
 : 6. (1:20)[c(TRUE, FALSE)] returns ##  [1]  1  3  5  7  9 11 13 15 17 19.
 : 7. Can add values to any index in a vector, as R will fill the intermediary spots with NA.
-: 8. Most basic way to define matrix rows and columns is to use the dim() function and specify the size of each dimension.
+
+: 8. Functions such as sample(), seq(), diag(), and runif() substitute a range when their input consists of a vector of length 1.
+ sample(6:7)
+ [1] 6 7
+ sample(6:6)
+ [1] 3 1 2 6 4 5
+
+: 9. Most basic way to define matrix rows and columns is to use the dim() function and specify the size of each dimension.
 
 <br>
 
@@ -92,9 +100,10 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 
 ; R control structures
 : 1. seq_along() builds a vector of indices over its argument.
- for (i in seq_along(my_vec)) { }
+ for (i in seq_along(vec)) # Good.
+ for (i in 1:length(vec))  # Bad.
 
-: 2. seq_along(empty_vec) returns ## integer(0).
+: 2. seq_along(empty_vec) and seq_along(NULL) returns ## integer(0).
 
 <br>
 
@@ -128,6 +137,7 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 
 == Conclusion and outlook ==
 
+R has straightforward syntax and it is particularly useful for vector based operations.
 
 <br>
 
