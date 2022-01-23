@@ -82,6 +82,11 @@ I went through each section of the unit 2 notebook at https://bcb420-2022.github
 : 5. Retrieve all sizes from the list.
  unlist(lapply(plasmidDB, function(x) { return (x$size) }))
 
+<br>
+
+; Subsetting and filtering
+: 1. The function order() is used to return values that are sorted. Not sort().
+: 2. grep() returns vector of indices while grepl() returns logical vector.
 
 <br>
 
