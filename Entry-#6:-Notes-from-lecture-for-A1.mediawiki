@@ -10,7 +10,7 @@ Make notes on core concepts of the normalization pipeline, learn how to interpre
 <br>
 
 == Procedure ==
-
+I watched the Week 4 and 5 lecture recordings while going through their corresponding PDF lecture slides.
 
 == Results ==
 ;Lecture 4
@@ -23,6 +23,6 @@ Make notes on core concepts of the normalization pipeline, learn how to interpre
 <br>
 
 == References ==
-1. Isserlin, Ruth. (2022, February 13). BCB420: Lecture 4 - Exploring the data and basics of Normalization [PDF slides].
+1. Isserlin, Ruth. (2022, February 13). <i>BCB420: Lecture 4 - Exploring the data and basics of Normalization</i> [PDF slides].
 
-2. Isserlin, Ruth. (2022, February 15). BCB420: Lecture 5 - Data exploration and Identifier mapping [PDF slides].
+2. Isserlin, Ruth. (2022, February 15). <i>BCB420: Lecture 5 - Data exploration and Identifier mapping</i> [PDF slides].
