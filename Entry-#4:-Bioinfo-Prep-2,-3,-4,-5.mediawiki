@@ -78,4 +78,4 @@ The field of bioinformatics revolves around more than just simple data analysis.
 
 == References ==
 
-Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology Bioinfo - Basics. Retrieved January 23, 2022, from https://bcb420-2022.github.io/Bioinfo_Basics/
+Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). <i>BCB420 - Computational System Biology Bioinfo - Basics.</i> Retrieved January 23, 2022, from https://bcb420-2022.github.io/Bioinfo_Basics/
