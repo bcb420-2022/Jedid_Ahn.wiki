@@ -1,0 +1,39 @@
+== Objective ==
+(Retroactive journal entry) Choose a GEO expression dataset that meets the following criteria.
+
+; Criteria
+: 1. A dataset of native, healthy human cells or tissue.
+: 2. An experiment with as complete of coverage as possible.
+: 3. An experiment with biological replicates.
+: 4. An experiment with an associated publication.
+: 5. An experiment with an associated counts file (not RAW).
+
+<br>
+
+<b>Time estimated:</b> 2 h <br>
+<b>Time taken:</b> 3 h <br>
+<b>Date started:</b> 2017-02-06 <br>
+<b>Date completed:</b> 2017-02-07
+
+<br>
+
+== Procedure ==
+
+<br>
+
+== Results ==
+
+;GSE69549
+: 1. Note
+
+;GSE66261
+: 1. Note
+
+
+<br>
+
+== Conclusion and outlook ==
+
+<br>
+
+== References ==
