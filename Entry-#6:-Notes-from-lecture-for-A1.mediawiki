@@ -13,8 +13,32 @@ Make notes on core concepts of the normalization pipeline, learn how to interpre
 I watched the Week 4 and 5 lecture recordings while going through their corresponding PDF lecture slides.
 
 == Results ==
-;Lecture 4
-: 1. Note
+;Variation
+: 1. Technical variation: Caused by instrumental, experimental variation.
+: 2. Biological variation: Came from different condition - what we are interested in.
+
+<br>
+
+; Normalization by library size
+: 1. Assumption: Samples come from similar experimental design and conditions, and ultimately should have similar amounts of reads.
+: 2. Method A: Total count normalization.
+: 3. Method B: RPKM or FPKM. Similar to total count but also takes into account length of transcript in calculation.
+
+<br>
+
+; Normalization by distribution
+: 1. Assumption: DE and non DE genes behave the same way. Technical variations in data will effect both.
+: 2. Assumption: Data is balanced - Similar # of up and down regulated genes.
+: 3. Method A: z-scored normalization. Centers data to 0 and SD to 1. Assumes data is normally distributed.
+: 4. Method B: Quantile normalization. Rank each sample by its value. Used primarily for microarray.
+
+<br>
+
+; Specialized normalization techniques for RNASeq
+: 1. Assumption: Most genes are not DE.
+: 2. Method A: Trimmed mean of m-values (TMM). Implemented in edgeR and sample based.
+: 3. TMM compares each sample to reference. Trimmed mean = average after removing upper and lower percentage of data points.
+: 4. Method B: Relative log expression (RLE). Implemented in DESeq and gene based.
 
 <br>
 
