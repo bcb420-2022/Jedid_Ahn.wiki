@@ -14,3 +14,6 @@ Bioinformatics & Computational Biology Specialist, Computer Science Major, Year 
 
 [https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%234:-Bioinfo-Prep-2,-3,-4,-5 Entry #4: Bioinfo Prep 2, 3, 4, 5]
 
+[https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%235:-Selecting-a-dataset-for-A1 Entry #5: Selecting a dataset for A1]
+
+[https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%236:-Notes-from-lecture-for-A1 Entry #6: Notes from lecture for A1]
