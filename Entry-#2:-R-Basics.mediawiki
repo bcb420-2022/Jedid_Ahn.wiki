@@ -143,5 +143,5 @@ R has straightforward syntax and it is particularly useful for vector based oper
 
 == References ==
 
-Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology
-R - Basics. Retrieved January 22, 2022, from https://bcb420-2022.github.io/R_basics/
+Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). <i>BCB420 - Computational System Biology
+R - Basics.</i> Retrieved January 22, 2022, from https://bcb420-2022.github.io/R_basics/
