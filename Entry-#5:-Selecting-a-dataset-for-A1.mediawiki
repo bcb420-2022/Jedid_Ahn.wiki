@@ -54,6 +54,6 @@ In the end, I was able to choose an expression dataset that interests me from a 
 <br>
 
 == References ==
-U.S. National Library of Medicine. (n.d.). <i>Geo accession viewer.</i> National Center for Biotechnology Information. Retrieved February 21, 2022, from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69549
+U.S. National Library of Medicine. (n.d.). <i>Geo accession viewer.</i> National Center for Biotechnology Information. Retrieved February 6, 2022, from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69549
 
-U.S. National Library of Medicine. (n.d.). <i>Geo accession viewer.</i> National Center for Biotechnology Information. Retrieved February 21, 2022, from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66261
+U.S. National Library of Medicine. (n.d.). <i>Geo accession viewer.</i> National Center for Biotechnology Information. Retrieved February 7, 2022, from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66261
