@@ -40,6 +40,49 @@ I watched the Week 4 and 5 lecture recordings while going through their correspo
 : 3. TMM compares each sample to reference. Trimmed mean = average after removing upper and lower percentage of data points.
 : 4. Method B: Relative log expression (RLE). Implemented in DESeq and gene based.
 
+<br><hr><br>
+
+; Data exploration and normalization
+: 1. Get expression data.
+ count_file_path <- rownames(GEOquery::getGEOSuppFiles(GEO_code))[1]
+
+: 2. Define the groups: List the information that pertains to each sample.
+ samples$patients
+ samples$cell_type
+
+: 3. Filter data: Get rid of genes with low counts. Filter by CPM and not counts directly to account for library size. n represents the number of samples of each group.
+ cpms = edgeR::cpm(exp)
+ keep = rowSums(cpms > 1) >= n
+ exp_filtered = exp[keep, ]
+
+: 4. Map: Map Ensembl gene IDs to more human readable HUGO gene symbols using biomaRt. (OPTIONAL if HUGO gene symbols already exist).
+ ensembl <- biomaRt::useMart("ensembl")
+ ensembl <- biomaRt::useDataset("hsapiens_gene_ensembl", mart = ensembl)
+ id_conversion <- biomaRt::getBM(attributes = c("ensembl_gene_id", "hgnc_symbol"), filters = c("ensembl_gene_id"), 
+                                 values = exp_filtered$ensembl_id, mart = ensembl)
+
+: 5. Create DGEList object for use by edgeR.
+ filtered_data_matrix <- as.matrix(exp_filtered)
+ rownames(filtered_data_matrix) <- exp_filtered$ensembl
+ d = edgeR::DGEList(counts = filtered_data_matrix, group = samples$cell_type)
+
+: 6. Calculate normalization factors, which normalizes library size for each sample using TMM.
+ d = edgeR::calcNormFactors(d)
+ normalized_counts <- edgeR::cpm(d)
+
+<br>
+
+; Dispersion and BCV plot
+: 1. Parameter that describes how much variance deviates from the mean.
+: 2. Common dispersion calculates common value for all genes.
+: 3. Tagwise dispersion calculates gene specific dispersions.
+: 4. Biological coefficient of variation (BCV) = dispersion squared.
+: 5. BCV plot - each dot is a gene.
+ edgeR::plotBCV(d, col.tagwise = "black", col.common = "red")
+
+: 6. Interpretation: Genes with low expression have high variation.
+: 7. Interpretation: More expression = dispersion values closer together = less variation.
+
 <br>
 
 == Conclusion and outlook ==
