@@ -6,7 +6,7 @@
 : 2. An experiment with as complete of coverage as possible.
 : 3. An experiment with biological replicates.
 : 4. An experiment with an associated publication.
-: 5. An experiment with an associated counts file (not RAW).
+: 5. An experiment with an associated counts file (not RAW). I did not know about this criteria until an email was sent out to students.
 
 <br>
 
@@ -18,6 +18,14 @@
 <br>
 
 == Procedure ==
+Rather than utilizing GEOmetadb, I chose my dataset from a library/table of RNASeq studies that I helped curate in my BCB330 project.
+
+; R script
+: 1. With SRA IDs in hand, I scraped their corresponding GSE and PMID from https://trace.ncbi.nlm.nih.gov/Traces/sra/?study=. This allowed me to identify their GEO ID for use in the GEO Accession viewer and whether the study had an associated publication.
+: 2. Using existing metadata from my project, I added the experiment category (e.g. treatment, disease, etc) and study description.
+: 3. An image of the table of studies is provided below.
+
+<img src="https://user-images.githubusercontent.com/22105889/155031176-a2c6331c-90d0-4dd3-8c6e-2db2c9956f11.png">
 
 <br>
 
