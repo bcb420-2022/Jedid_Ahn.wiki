@@ -30,18 +30,30 @@ Rather than utilizing GEOmetadb, I chose my dataset from a library/table of RNAS
 <br>
 
 == Results ==
+I was looking specifically for studies related to immune responses and human T cell differentiation, as I was interested in learning more about different treatments and their effect on differential expression.
 
-;GSE69549
-: 1. Note
+;GSE69549: Transcriptome analysis of CD4+ T cells reveals imprint of BACH2 and IFNγ regulation
+: 1. The experiment was well annotated, used a reputable platform (Illumina HiSeq 2000), and had 74 samples with more than enough replicates.
+: 2. Coverage of the experiment was high despite the focus on the differential expression of two genes in particular (BACH2 and IFNγ).
+: 3. Unfortunately, the study did not come with a supplementary counts file, which is required for the assignment.
+: 4. Thus, this dataset had to be eliminated from consideration.
 
-;GSE66261
-: 1. Note
+<br>
 
+;GSE66261: Expression and functions of long noncoding RNAs during human T helper cell differentiation
+: 1. The experiment was also well annotated, used Illumina HiSeq, and had 12 samples with 2 technical replicates.
+: 2. Coverage was high with 51,108 genes.
+: 3. This dataset did come with a counts file and also came conveniently with HUGO gene symbols alongside the Ensembl gene IDs.
+: 4. This study was also more interesting as it looked into the regulation of long noncoding RNAs on human T cell differentiation. Thus, it was chosen for the assignment.
 
 <br>
 
 == Conclusion and outlook ==
+In the end, I was able to choose an expression dataset that interests me from a biological perspective, while satisfying all requirements.
 
 <br>
 
 == References ==
+U.S. National Library of Medicine. (n.d.). Geo accession viewer. National Center for Biotechnology Information. Retrieved February 21, 2022, from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69549
+
+U.S. National Library of Medicine. (n.d.). Geo accession viewer. National Center for Biotechnology Information. Retrieved February 21, 2022, from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66261
