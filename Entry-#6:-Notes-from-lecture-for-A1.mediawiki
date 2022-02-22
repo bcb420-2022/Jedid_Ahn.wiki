@@ -139,6 +139,7 @@ I watched the Week 4 and 5 lecture recordings while going through their correspo
 <br>
 
 == Conclusion and outlook ==
+I learned more about the different normalization techniques that are used and why they are necessary to account for technical variation. In addition, I structured and organized the code from the lecture slides to create a processing and normalization pipeline for A1, while identifying which plots are necessary for interpretation of expression datasets.
 
 <br>
 
