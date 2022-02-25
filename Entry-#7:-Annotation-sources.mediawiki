@@ -20,17 +20,27 @@ Find an annotation dataset for human genes and answer six questions about the re
 ; 1. What sort of data is it? What sort of information does it offer us?
 : Enrichr is an integrative web-based tool for ranking enriched terms from a list of genes. The analysis is divided into 5 primary categories of enrichment: transcription, pathways, ontologies, diseases/drugs, and cell types. Each category compiles annotations from multiple library sources, which include ARCHS4 for transcription, KEGG and MSigDB Hallmark for pathways, and GO for ontology.
 
+<br>
+
 ; 2. When and where was it published? Was it published?
-: Note
+: Enrichr was published in 2013 with the following paper: [https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-14-128 Enrichr: interactive and collaborative HTML5 gene list enrichment analysis tool]. Their most recent paper was published in 2016, which coincided with a major update of the tool and the addition of a large number of features and data sets: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987924/ Enrichr: a comprehensive gene set enrichment analysis web server 2016 update].
+
+<br>
 
 ; 3. Is this annotation set updated regularly or is it a static source?
-: Note
+: The annotation sets are updated occasionally, with new libraries being added once per year. The most recent update was March 29, 2021, and the complete update log can be viewed [https://maayanlab.cloud/Enrichr/#new here].
+
+<br>
 
 ; 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-: Note
+: The gene set libraries can be downloaded directly from their [https://maayanlab.cloud/Enrichr/#libraries website].
+
+<br>
 
 ; 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 : Note
+
+<br>
 
 ; 6. What identifiers are associated with these annotations?
 : Note
