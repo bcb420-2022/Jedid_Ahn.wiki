@@ -1,12 +1,5 @@
 == Objective ==
-Find an annotation dataset and answer the following information about the resource.
-
-1. What sort of data is it? What sort of information does it offer us? <br>
-2. When and where was it published? Was it published? <br>
-3. Is this annotation set updated regularly or is it a static source? <br>
-4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found) <br>
-5. How is the data formatted and released? Does it exist in some sort of standard file format? <br>
-6. What identifiers are associated with these annotations?
+Find an annotation dataset for human genes and answer six questions about the resource.
 
 <b>Time estimated:</b> 2 h <br>
 <b>Time taken:</b>  h <br>
@@ -24,7 +17,22 @@ Find an annotation dataset and answer the following information about the resour
 
 == Results ==
 
-;Title
+; 1. What sort of data is it? What sort of information does it offer us?
+: Note
+
+; 2. When and where was it published? Was it published?
+: Note
+
+; 3. Is this annotation set updated regularly or is it a static source?
+: Note
+
+; 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+: Note
+
+; 5. How is the data formatted and released? Does it exist in some sort of standard file format?
+: Note
+
+; 6. What identifiers are associated with these annotations?
 : Note
 
 <br>
