@@ -18,7 +18,7 @@ Find an annotation dataset for human genes and answer six questions about the re
 == Results ==
 
 ; 1. What sort of data is it? What sort of information does it offer us?
-: Note
+: Enrichr is an integrative web-based tool for ranking enriched terms from a list of genes. The analysis is divided into 5 primary categories of enrichment: transcription, pathways, ontologies, diseases/drugs, and cell types. Each category compiles annotations from multiple library sources, which include ARCHS4 for transcription, KEGG and MSigDB Hallmark for pathways, and GO for ontology.
 
 ; 2. When and where was it published? Was it published?
 : Note
