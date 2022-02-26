@@ -14,7 +14,7 @@ Find an annotation dataset for human genes and answer six questions about the re
 : 1. I searched for "annotated gene set database" on Google and came across Enrichr, which wasn't chosen by another student.
 : 2. I fiddled around with the tool by using example input data and learning about the different outputs generated.
 : 3. I browsed the update log, library, and help page to better understand the tool.
-: 3. I read two papers associated with the tool.
+: 4. I read two papers associated with the tool.
 
 <br>
 
@@ -41,17 +41,17 @@ Find an annotation dataset for human genes and answer six questions about the re
 <br>
 
 ; 5. How is the data formatted and released? Does it exist in some sort of standard file format?
-: Note
+: Formatting of gene set libraries depends on the annotation source, but the standard file format is tab delimited .txt files.
 
 <br>
 
 ; 6. What identifiers are associated with these annotations?
-: Note
+: It depends on the annotation source, but nearly all seem to use HGNC symbols. The most prevalent source is GO, and Enrichr also uses its GO identifiers.
 
 <br>
 
 == Conclusion and outlook ==
-
+Enrichr is a powerful and popular tool for gene set enrichment analysis and functional annotation.
 <br>
 
 == References ==
