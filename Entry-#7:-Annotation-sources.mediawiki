@@ -2,15 +2,15 @@
 Find an annotation dataset for human genes and answer six questions about the resource.
 
 <b>Time estimated:</b> 2 h <br>
-<b>Time taken:</b>  h <br>
+<b>Time taken:</b> 3 h <br>
 <b>Date started:</b> 2022-02-24 <br>
-<b>Date completed:</b> 
+<b>Date completed: 2022-02-25</b> 
 
 <br>
 
 == Procedure ==
 
-; Enrichr
+; Enrichr analysis
 : 1. I searched for "annotated gene set database" on Google and came across Enrichr, which wasn't chosen by another student.
 : 2. I fiddled around with the tool by using example input data and learning about the different outputs generated.
 : 3. I browsed the update log, library, and help page to better understand the tool.
@@ -51,7 +51,8 @@ Find an annotation dataset for human genes and answer six questions about the re
 <br>
 
 == Conclusion and outlook ==
-Enrichr is a powerful and popular tool for gene set enrichment analysis and functional annotation.
+Enrichr is a powerful and popular tool for gene set enrichment analysis and functional annotation. Enrichr's most powerful feature is its annotation library, which is composed of gene sets from many different sources including GO, Reactome, KEGG, and MSigDB.
+
 <br>
 
 == References ==
