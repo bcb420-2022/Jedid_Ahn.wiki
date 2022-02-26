@@ -10,15 +10,18 @@ Find an annotation dataset for human genes and answer six questions about the re
 
 == Procedure ==
 
-;Title
-: Note
+; Enrichr
+: 1. I searched for "annotated gene set database" on Google and came across Enrichr, which wasn't chosen by another student.
+: 2. I fiddled around with the tool by using example input data and learning about the different outputs generated.
+: 3. I browsed the update log, library, and help page to better understand the tool.
+: 3. I read two papers associated with the tool.
 
 <br>
 
 == Results ==
 
 ; 1. What sort of data is it? What sort of information does it offer us?
-: Enrichr is an integrative web-based tool for ranking enriched terms from a list of genes. The analysis is divided into 5 primary categories of enrichment: transcription, pathways, ontologies, diseases/drugs, and cell types. Each category compiles annotations from multiple library sources, which include ARCHS4 for transcription, KEGG and MSigDB Hallmark for pathways, and GO for ontology.
+: Enrichr is an integrative web-based tool for ranking enriched terms from a list of genes and visualizing enrichment results using graphs. The analysis is divided into 5 primary categories of enrichment: transcription, pathways, ontologies, diseases/drugs, and cell types. Each category compiles annotations from multiple library sources, which include ARCHS4 for transcription, KEGG and MSigDB Hallmark for pathways, and GO for ontology.
 
 <br>
 
