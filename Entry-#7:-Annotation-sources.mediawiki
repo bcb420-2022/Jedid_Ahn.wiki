@@ -55,3 +55,6 @@ Find an annotation dataset for human genes and answer six questions about the re
 <br>
 
 == References ==
+1. Chen, E. Y., Tan, C. M., Kou, Y., Duan, Q., Wang, Z., Meirelles, G. V., Clark, N. R., & Ma’ayan, A. (2013). Enrichr: interactive and collaborative HTML5 gene list enrichment analysis tool. <i>BMC Bioinformatics, 14,</i> 128. https://doi.org/10.1186/1471-2105-14-128
+
+2. Kuleshov, M. V., Jones, M. R., Rouillard, A. D., Fernandez, N. F., Duan, Q., Wang, Z., Koplev, S., Jenkins, S. L., Jagodnik, K. M., Lachmann, A., McDermott, M. G., Monteiro, C. D., Gundersen, G. W., & Ma’ayan, A. (2016). Enrichr: a comprehensive gene set enrichment analysis web server 2016 update. <i>Nucleic Acids Research, 44</i>(W1), W90-7. https://doi.org/10.1093/nar/gkw377
