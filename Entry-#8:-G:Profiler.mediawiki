@@ -1,7 +1,7 @@
 == Objective ==
-Run a G:Profiler enrichment analysis on a list of genes.
+Run a gene list enrichment analysis on a list of genes using G:Profiler and interpret its results.
 
-<b>Time estimated:</b> 2 h <br>
+<b>Time estimated:</b> 1 h <br>
 <b>Time taken:</b>  h <br>
 <b>Date started:</b> 2022-03-06 <br>
 <b>Date completed:</b>
@@ -39,7 +39,10 @@ Run a G:Profiler enrichment analysis on a list of genes.
 <br>
 
 ; 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-: Note
+: Yes, it did. The following are the top terms returned in each data source.
+: GO biological process: antigen processing and presentation
+: Reactome: Immunoregulatory interactions between a Lymphoid
+: Wiki pathways: TYROBP causal network in microglia
 
 <br>
 
@@ -58,3 +61,4 @@ Run a G:Profiler enrichment analysis on a list of genes.
 <br>
 
 == References ==
+Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; doi:10.1093/nar/gkz369 [PDF].
