@@ -2,9 +2,9 @@
 Run a gene list enrichment analysis on a list of genes using G:Profiler and interpret its results.
 
 <b>Time estimated:</b> 1 h <br>
-<b>Time taken:</b>  h <br>
+<b>Time taken:</b> 1 h <br>
 <b>Date started:</b> 2022-03-06 <br>
-<b>Date completed:</b>
+<b>Date completed:</b> 2022-03-06
 
 <br>
 
@@ -47,18 +47,21 @@ Run a gene list enrichment analysis on a list of genes using G:Profiler and inte
 <br>
 
 ; 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-: Note
+: Out of the 4 subtypes characterized by TCGA ((i) chemokine expression in the immunoreactive subtype, (ii) proliferation marker expression in the proliferative subtype, (iii) ovarian tumor marker expression in the differentiated subtype, and (iv) expression of markers suggestive), I think this gene list represents the immunoreactive subtype as the top terms from all 3 data sources show implications in immune response.
 
 <br>
 
 ; 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
-: Note
+: Yes, TFEC is found annotated in 4 pathways. The terms are: response to stimulus, response to stress, cellular response to stimulus, and positive regulation of biological process.
 
 <br>
 
 == Conclusion and outlook ==
+G:Profiler is a powerful tool for gene list enrichment analysis by identifying term names associated with the biological pathways of the query gene list.
 
 <br>
 
 == References ==
-Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; doi:10.1093/nar/gkz369 [PDF].
+1. Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). <i>Nucleic acids research, 47</i>(W1), W191–W198. https://doi.org/10.1093/nar/gkz369
+
+2. Chen, G. M., Kannan, L., Geistlinger, L., Kofia, V., Safikhani, Z., Gendoo, D., Parmigiani, G., Birrer, M., Haibe-Kains, B., & Waldron, L. (2018). Consensus on Molecular Subtypes of High-Grade Serous Ovarian Carcinoma. <i>Clinical cancer research : an official journal of the American Association for Cancer Research, 24</i>(20), 5037–5047. https://doi.org/10.1158/1078-0432.CCR-18-0784
