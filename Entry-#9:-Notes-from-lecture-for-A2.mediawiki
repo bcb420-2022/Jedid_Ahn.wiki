@@ -1,0 +1,29 @@
+== Objective ==
+Make notes on how to conduct differential expression expression and thresholded gene set enrichment analysis, while adding important and relevant code chunks.
+
+<b>Time estimated:</b> 3 h <br>
+<b>Time taken:</b> <br>
+<b>Date started:</b> 2017-03-13 <br>
+<b>Date completed:</b>
+
+<br>
+
+== Procedure ==
+I watched the Week 6 and 7 lecture recordings while going through their corresponding PDF lecture slides.
+
+<br>
+
+== Results ==
+;Note
+: Point
+
+<br>
+
+== Conclusion and outlook ==
+
+<br>
+
+== References ==
+1. Isserlin, Ruth. (2022, February 15). <i>BCB420: Lecture 6 - Differential Expression</i> [PDF slides].
+
+2. Isserlin, Ruth. (2022, February 28). <i>BCB420: Lecture 7 - Lecture 7 - Annotation Dataset and Intro to Pathway analysis</i> [PDF slides].
