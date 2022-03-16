@@ -81,6 +81,30 @@ I watched the Week 6 and 7 lecture recordings while going through their correspo
  glmQLFit()
 : 3. LRT: For limited number of samples.
 
+<br><hr><br>
+
+; Annotation source
+: Dataset that adds functional info, pathway info, and disease status/signature to a set of genes.
+
+; GMT file format
+: 1. Defined by GSEA tool and usual input for enrichment.
+: 2. Each row represents pathway or gene set: name, description, tab delimited list of genes associated with pathway.
+
+<br>
+
+; Rank and threshold
+
+; Rank calculation: -log10(pval) * sign of logFC
+: The larger the number, the smaller the pvalue.
+: Upregulated = positive, downregulated = negative
+: Ranked gene list = non-thresholded list
+: The question to ask is if there are gene sets or pathways that are ranked high or low in my ranked list?
+
+; Threshold calculation: genes with pval < threshold
+: Are there gene sets or pathways that are enriched/overrepresented or depleted/underrepresentated in my list?
+: Can use Fisher exact test or hypergeometric test.
+: Use tools like DAVID, g:Profiler, and EnrichR.
+
 <br>
 
 == Conclusion and outlook ==
