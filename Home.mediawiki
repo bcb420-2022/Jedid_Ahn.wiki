@@ -21,3 +21,5 @@ Bioinformatics & Computational Biology Specialist, Computer Science Major, Year 
 [https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%237:-Annotation-sources Entry #7: Annotation sources]
 
 [https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%238:-G:Profiler Entry #8: G:Profiler]
+
+[https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%239:-Notes-from-lecture-for-A2 Entry #9: Notes from lecture for A2]
