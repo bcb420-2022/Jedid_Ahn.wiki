@@ -14,8 +14,72 @@ I watched the Week 6 and 7 lecture recordings while going through their correspo
 <br>
 
 == Results ==
-;Note
-: Point
+; Heatmap
+: 1. Scale/normalize the data to better visualize.
+: 2. Heatmap includes negative values.
+: 3. Samples should be grouped in heatmap just like in MDS plot, where samples or condition is driving expression.
+
+ heatmap_matrix <- normalized_counts
+ top_hits <- rownames(output_hits)[output_hits$P.Value < 0.05]
+ heatmap_matrix_tophits <- t(
+   scale(t(heatmap_matrix[which(rownames(heatmap_matrix) %in% top_hits),]))
+   )
+
+ if(min(heatmap_matrix_tophits) == 0){
+   heatmap_col = colorRamp2(c(0, max(heatmap_matrix_tophits)), c("white", "red"))
+ } else {
+   heatmap_col = colorRamp2(c(min(heatmap_matrix_tophits), 0,
+                              max(heatmap_matrix_tophits)), c("blue", "white", "red"))
+ }
+
+ heatmap <- ComplexHeatmap::Heatmap(as.matrix(heatmap_matrix_tophits),
+                                    cluster_rows = TRUE,
+                                    cluster_columns = TRUE,
+                                    show_row_dend = TRUE,
+                                    show_column_dend = TRUE,
+                                    col = heatmap_col,
+                                    show_column_names = TRUE,
+                                    show_row_names = FALSE,
+                                    show_heatmap_legend = TRUE
+                                    )
+
+<br>
+
+; Is gene DE in our samples?
+: 1. Use t-test to compare individual genes.
+: 2. Assumes that 2 samples are normally distributed.
+: 3. Doesn't account for biological variation between patients.
+: 4. limma and edgeR control for these variations.
+
+<br>
+
+; limma: Linear models to define DE.
+: 1. Can view clustering of samples using 
+ limma::plotMDS
+: 2. Patient variation very important if they are clustered together.
+
+; Create linear model
+: 1. Create design matrix using model.matrix.
+ model_design <- model.matrix(~ samples$library + samples$condition)
+
+: 2. Create data matrix and fit data to model.
+ expression_mat <- as.matrix(normalized_counts)
+ minimal_set <- Biobase::ExpressionSet(assayData = expression_mat)
+ fit <- limma::lmFit(minimal_set, model_design)
+
+: 3. Apply empirical Bayes to compute DE for model.
+ fit2 <- limma::eBayes(fit, trend = TRUE)
+
+: 4. Control for high number of tests by performing multiple hypothesis testing. Benjamini Hochberg method controls for FDR.
+ output_hits <- limma::topTable(fit2, coef = ncol(model_design), adjust.method = "BH", number = nrow(expression_mat))
+
+<br>
+
+; edgeR: Provides other models to define DE.
+: 1. exactTest: 1 factor.
+: 2. quasi likelihood: For bulk RNASeq.
+ glmQLFit()
+: 3. LRT: For limited number of samples.
 
 <br>
 
