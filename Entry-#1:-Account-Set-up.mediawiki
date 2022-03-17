@@ -3,8 +3,8 @@ Prepare for the course by setting up the required repository, wiki, and Docker c
 
 <b>Time estimated:</b> 1 h <br>
 <b>Time taken:</b> 2 h <br>
-<b>Date started:</b> 2017-01-11 <br>
-<b>Date completed:</b> 2017-01-14
+<b>Date started:</b> 2022-01-11 <br>
+<b>Date completed:</b> 2022-01-14
 
 <br>
 
