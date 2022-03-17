@@ -3,8 +3,8 @@ Learn optimal R coding syntax and what code to avoid when writing scripts.
 
 <b>Time estimated:</b> 3 h <br>
 <b>Time taken:</b> 4 h <br>
-<b>Date started:</b> 2017-01-22 <br>
-<b>Date completed:</b> 2017-01-23 
+<b>Date started:</b> 2022-01-22 <br>
+<b>Date completed:</b> 2022-01-23 
 
 <br>
 
