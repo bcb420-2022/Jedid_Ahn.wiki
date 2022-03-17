@@ -3,8 +3,8 @@ Learn introductory bioinformatics concepts in preparation for the upcoming Week 
 
 <b>Time estimated:</b> 3 h <br>
 <b>Time taken:</b> 3 h <br>
-<b>Date started:</b> 2017-01-12 <br>
-<b>Date completed:</b> 2017-01-12
+<b>Date started:</b> 2022-01-12 <br>
+<b>Date completed:</b> 2022-01-12
 
 <br>
 
