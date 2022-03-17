@@ -107,6 +107,26 @@ I watched the Week 6 and 7 lecture recordings while going through their correspo
 
 <br>
 
+; Create thresholded list of genes
+ output_hits[, "rank"] <- -log(output_hits$P.Value, base = 10) * sign(output_hits$logFC)
+ output_hits <- output_hits[order(output_hits$rank), ]
+
+ upregulated_genes <- rownames(output_hits)[which(output_hits$P.Value < 0.05 & 
+                                                    output_hits$logFC > 0)]
+ downregulated_genes <- rownames(output_hits)[which(output_hits$P.Value < 0.05 & 
+                                                      output_hits$logFC < 0)]
+
+; Run g:Profiler analysis in R using a p-value threshold of 0.05 and GO:BP, KEGG, Reactome (REAC), and Wiki Pathways (WP) as the annotation sources.
+ gost_res <- gprofiler2::gost(query, organism = "hsapiens", 
+                              correction_method = c("fdr"),
+                              user_threshold = 0.05,
+                              sources = c("GO:BP", "KEGG", "REAC", "WP"))
+
+; Visualize the g:Profiler results and identify top term names.
+ gprofiler2::gostplot(gost_res)
+
+<br>
+
 == Conclusion and outlook ==
 
 <br>
