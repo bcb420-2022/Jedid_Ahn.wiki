@@ -4,8 +4,8 @@ Make notes on core concepts of the normalization pipeline, learn how to interpre
 
 <b>Time estimated:</b> 2 h <br>
 <b>Time taken:</b> 3 h <br>
-<b>Date started:</b> 2017-02-21 <br>
-<b>Date completed:</b> 2017-02-21
+<b>Date started:</b> 2022-02-21 <br>
+<b>Date completed:</b> 2022-02-21
 
 <br>
 
