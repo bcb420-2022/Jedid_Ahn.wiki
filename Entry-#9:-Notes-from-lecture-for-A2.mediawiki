@@ -2,9 +2,9 @@
 Make notes on how to conduct differential expression expression and thresholded gene set enrichment analysis, while adding important and relevant code chunks.
 
 <b>Time estimated:</b> 3 h <br>
-<b>Time taken:</b> <br>
-<b>Date started:</b> 2017-03-13 <br>
-<b>Date completed:</b>
+<b>Time taken:</b> 3 h <br>
+<b>Date started:</b> 2022-03-13 <br>
+<b>Date completed:</b> 2022-03-16
 
 <br>
 
@@ -95,10 +95,10 @@ I watched the Week 6 and 7 lecture recordings while going through their correspo
 ; Rank and threshold
 
 ; Rank calculation: -log10(pval) * sign of logFC
+: The question to ask is if there are gene sets or pathways that are ranked high or low in my ranked list?
 : The larger the number, the smaller the pvalue.
 : Upregulated = positive, downregulated = negative
 : Ranked gene list = non-thresholded list
-: The question to ask is if there are gene sets or pathways that are ranked high or low in my ranked list?
 
 ; Threshold calculation: genes with pval < threshold
 : Are there gene sets or pathways that are enriched/overrepresented or depleted/underrepresentated in my list?
@@ -128,6 +128,7 @@ I watched the Week 6 and 7 lecture recordings while going through their correspo
 <br>
 
 == Conclusion and outlook ==
+I learned how to run a differential expression analysis using limma in R while also performing multiple hypothesis testing. In addition, I learned how to run a gene list enrichment analysis using gprofiler2 in R.
 
 <br>
 
