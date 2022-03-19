@@ -64,7 +64,7 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 
 ; 2c. What is the top gene associated with this geneset.
 : HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION: FBN1
-: HALLMARK_INTERFERON_ALPHA_RESPONSE: PROCR\
+: HALLMARK_INTERFERON_ALPHA_RESPONSE: PROCR
 
 <br>
 
