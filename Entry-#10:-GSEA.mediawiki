@@ -40,12 +40,27 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 
 == Results ==
 
-; Parameter selection explanation
-: Gene set permutation: As per the lecture, permutation shuffles the genes associated with a gene set and will do n number of randomizations and calculate ES for each randomization. The default value of 1000 was chosen as it allows for enough randomizations to stabilize p-values while maintaining a reasonable runtime.
+; 1. Explain the reasons for using each of the above parameters.
+: Gene set permutation of 1000: As per the lecture, permutation shuffles the genes associated with a gene set and will do n number of randomizations and calculate ES for each randomization. The default value of 1000 was chosen as it allows for enough randomizations to stabilize p-values while maintaining a reasonable runtime.
 : Maximum geneset size of 200: More than 200 will only increase the runtime of the analysis with minimal increase in quality.
 : Minimum geneset size of 15: Less than 15 will lead to unreliable and inaccurate results and possible noise in the data.
+; Collapse/Remap to gene symbols to No_Collapse: No_Collapse was chosen due to the lack of a chip platform. Rather, we want to use the data "as is" in the original format.
 
 <br>
+
+; 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?
+: Note
+
+<br>
+
+; 2a. What is its pvalue, ES, NES and FDR associated with it?
+: Note
+
+; 2b. How many genes in its leading edge?
+: Note
+
+; 2c. What is the top gene associated with this geneset.
+: Note
 
 == Conclusion and outlook ==
 
