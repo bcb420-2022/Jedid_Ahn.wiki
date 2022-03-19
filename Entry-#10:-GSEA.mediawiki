@@ -67,7 +67,7 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 : HALLMARK_INTERFERON_ALPHA_RESPONSE: PROCR
 
 == Conclusion and outlook ==
-
+GSEA is a powerful and popular tool for identifying whether there are gene sets or pathways that are ranked high or low in a ranked gene list.
 <br>
 
 == References ==
