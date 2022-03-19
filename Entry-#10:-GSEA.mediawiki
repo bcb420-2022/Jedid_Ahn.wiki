@@ -59,7 +59,8 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 : HALLMARK_INTERFERON_ALPHA_RESPONSE: pvalue = 0.000, ES = -0.86, NES = -2.95, FDR = 0.000
 
 ; 2b. How many genes in its leading edge?
-: Note
+: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION: 144
+: HALLMARK_INTERFERON_ALPHA_RESPONSE: 80
 
 ; 2c. What is the top gene associated with this geneset.
 : HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION: FBN1
@@ -70,3 +71,5 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 <br>
 
 == References ==
+
+1. Isserlin, R. (2022). <i>BCB420: Lecture 10 - Recap and GSEA.</i>
