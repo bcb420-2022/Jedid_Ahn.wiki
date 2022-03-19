@@ -133,6 +133,6 @@ I learned how to run a differential expression analysis using limma in R while a
 <br>
 
 == References ==
-1. Isserlin, Ruth. (2022, February 15). <i>BCB420: Lecture 6 - Differential Expression</i> [PDF slides].
+1. Isserlin, R. (2022). <i>BCB420: Lecture 6 - differential expression.</i>
 
-2. Isserlin, Ruth. (2022, February 28). <i>BCB420: Lecture 7 - Lecture 7 - Annotation Dataset and Intro to Pathway analysis</i> [PDF slides].
+2. Isserlin, R. (2022). <i>BCB420: Lecture 7 - annotation dataset and intro to pathway analysis.</i>
