@@ -34,7 +34,7 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 
 ; Run GSEA using the GUI
 : The ranked gene list and gene set file were loaded through the "Load data" tab.
-: "Run GSEAPreranked" tab was selected with the following parameters: 1000 permutations, maximum geneset size of 200, and minimum geneset size of 15.
+: "Run GSEAPreranked" tab was selected with the following parameters: 1000 permutations, maximum geneset size of 200, minimum geneset size of 15, and Collapse/Remap to gene symbols to No_Collapse.
 
 <br>
 
