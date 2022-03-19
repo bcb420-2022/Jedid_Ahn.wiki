@@ -40,8 +40,10 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 
 == Results ==
 
-; Note
-: Note
+; Parameter selection explanation
+: Gene set permutation: As per the lecture, permutation shuffles the genes associated with a gene set and will do n number of randomizations and calculate ES for each randomization. The default value of 1000 was chosen as it allows for enough randomizations to stabilize p-values while maintaining a reasonable runtime.
+: Maximum geneset size of 200: More than 200 will only increase the runtime of the analysis with minimal increase in quality.
+: Minimum geneset size of 15: Less than 15 will lead to unreliable and inaccurate results and possible noise in the data.
 
 <br>
 
