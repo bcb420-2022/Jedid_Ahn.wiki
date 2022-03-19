@@ -10,8 +10,31 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 
 == Procedure ==
 
-; Note
-: Note
+; Download and install GSEA
+: The GSEA program was downloaded from this website: http://software.broadinstitute.org/gsea/index.jsp
+
+; Download relevant files
+: The mesenchymal vs immuno rank file was downloaded from this link: https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk
+: The gene set file was downloaded from R using the following code:
+
+ data_dir <- paste0(getwd(), "/")
+ gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+ # list all the files on the server
+ filenames = RCurl::getURL(gmt_url)
+ tc = textConnection(filenames)
+ contents = readLines(tc)
+ close(tc)
+ # get the gmt that has all the pathways and does not include terms inferred
+ # from electronic annotations(IEA) start with gmt file that has pathways only
+ rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents,
+              perl = TRUE)
+ gmt_file = unlist(regmatches(contents, rx))
+ dest_gmt_file <- file.path(data_dir, gmt_file)
+ download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
+
+; Run GSEA using the GUI
+: The ranked gene list and gene set file were loaded through the "Load data" tab.
+: "Run GSEAPreranked" tab was selected with the following parameters: 1000 permutations, maximum geneset size of 200, and minimum geneset size of 15.
 
 <br>
 
