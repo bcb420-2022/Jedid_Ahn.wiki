@@ -49,18 +49,21 @@ Perform a GSEA preranked analysis on a mesenchymal vs immuno rank file using a g
 <br>
 
 ; 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?
-: Note
+: Mesenchymal: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+: Immunoreactive: HALLMARK_INTERFERON_ALPHA_RESPONSE
 
 <br>
 
 ; 2a. What is its pvalue, ES, NES and FDR associated with it?
-: Note
+: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION: pvalue = 0.000, ES = 0.86, NES = 2.54, FDR = 0.000
+: HALLMARK_INTERFERON_ALPHA_RESPONSE: pvalue = 0.000, ES = -0.86, NES = -2.95, FDR = 0.000
 
 ; 2b. How many genes in its leading edge?
 : Note
 
 ; 2c. What is the top gene associated with this geneset.
-: Note
+: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION: FBN1
+: HALLMARK_INTERFERON_ALPHA_RESPONSE: PROCR
 
 == Conclusion and outlook ==
 
