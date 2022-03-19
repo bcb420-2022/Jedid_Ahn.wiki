@@ -144,6 +144,7 @@ I learned more about the different normalization techniques that are used and wh
 <br>
 
 == References ==
-1. Isserlin, Ruth. (2022, February 13). <i>BCB420: Lecture 4 - Exploring the data and basics of Normalization</i> [PDF slides].
 
-2. Isserlin, Ruth. (2022, February 15). <i>BCB420: Lecture 5 - Data exploration and Identifier mapping</i> [PDF slides].
+1. Isserlin, R. (2022). <i>BCB420: Lecture 4 - Exploring the data and basics of Normalization.</i>
+
+2. Isserlin, R. (2022). <i>BCB420: Lecture 5 - Data exploration and Identifier mapping.</i>
