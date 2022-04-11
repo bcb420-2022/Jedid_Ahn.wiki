@@ -1,0 +1,52 @@
+== Objective ==
+Make notes on GSEA, Cytoscape, and EnrichmentMap.
+
+<b>Time estimated:</b> 2 h <br>
+<b>Time taken:</b>  h <br>
+<b>Date started:</b> 2022-04-10 <br>
+<b>Date completed:</b>
+
+<br>
+
+== Procedure ==
+I watched the Week 10, 11, and 12 lecture recordings while going through their corresponding PDF lecture slides.
+
+<br>
+
+== Results ==
+; GSEA Input
+1. Requires GO biological pathways file, which can be downloaded using the following code.
+
+ data_dir <- paste0(getwd(), "/")
+ gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+ # list all the files on the server
+ filenames = RCurl::getURL(gmt_url)
+ tc = textConnection(filenames)
+ contents = readLines(tc)
+ close(tc)
+ # get the gmt that has all the pathways and does not include terms inferred
+ # from electronic annotations(IEA) start with gmt file that has pathways only
+ rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents,
+               perl = TRUE)
+ gmt_file = unlist(regmatches(contents, rx))
+ dest_gmt_file <- file.path(data_dir, gmt_file)
+ download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
+
+<br>
+
+; GSEA parameters
+: 
+
+<br>
+
+== Conclusion and outlook ==
+
+
+<br>
+
+== References ==
+1. Isserlin, R. (2022). <i>BCB420: Lecture 10 - Recap and GSEA</i>
+
+2. Isserlin, R. (2022). <i>BCB420: Lecture 11 - Cytoscape101</i>
+
+3. Isserlin, R. (2022). <i>BCB420: Lecture 12 - Enrichment Map and other Cytoscape Apps</i>
