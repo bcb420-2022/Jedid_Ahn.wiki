@@ -84,6 +84,8 @@ I watched the Week 10, 11, and 12 lecture recordings while going through their c
  gmt_tf_sub <- gmt_tf[interested_tf]
  write.GMT(gmt_tf_sub, "Human_TranscriptionFactors_MSigdb_April_01_2022_symbol_subset.gmt")
 
+<br>
+
 == Conclusion and outlook ==
 I learned how to run a GSEA using their GUI, while also learning how to navigate through Cytoscape and Cytoscape apps such as EnrichmentMap.
 
