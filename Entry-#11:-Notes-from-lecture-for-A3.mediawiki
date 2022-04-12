@@ -45,8 +45,10 @@ I watched the Week 10, 11, and 12 lecture recordings while going through their c
 <br>
 
 == References ==
-1. Isserlin, R. (2022). <i>BCB420: Lecture 10 - Recap and GSEA</i>
+1. Isserlin, R. (2022). <i>BCB420: Lecture 10 - Recap and GSEA.</i>
 
-2. Isserlin, R. (2022). <i>BCB420: Lecture 11 - Cytoscape101</i>
+2. Isserlin, R. (2022). <i>BCB420: Lecture 11 - Cytoscape101.</i>
 
-3. Isserlin, R. (2022). <i>BCB420: Lecture 12 - Enrichment Map and other Cytoscape Apps</i>
+3. Isserlin, R. (2022). <i>BCB420: Lecture 12 - Enrichment Map and other Cytoscape Apps.</i>
+
+4. Paczkowska, M., Barenboim, J., Sintupisut, N., Fox, N. S., Zhu, H., Abd-Rabbo, D., Mee, M. W., Boutros, P., & Reimand, J. (2020). Integrative pathway enrichment analysis of multivariate omics data. <i>Nat Commun. 11</i>(1):735. doi:10.1038/s41467-019-13983-9
