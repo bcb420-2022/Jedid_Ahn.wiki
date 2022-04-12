@@ -2,9 +2,9 @@
 Make notes on GSEA, Cytoscape, and EnrichmentMap.
 
 <b>Time estimated:</b> 2 h <br>
-<b>Time taken:</b>  h <br>
+<b>Time taken:</b> 2 h <br>
 <b>Date started:</b> 2022-04-10 <br>
-<b>Date completed:</b>
+<b>Date completed:</b> 2022-04-11
 
 <br>
 
@@ -85,7 +85,7 @@ I watched the Week 10, 11, and 12 lecture recordings while going through their c
  write.GMT(gmt_tf_sub, "Human_TranscriptionFactors_MSigdb_April_01_2022_symbol_subset.gmt")
 
 == Conclusion and outlook ==
-I learned how to run a GSEA using their GUI, while also learning how to navigate through Cytoscape and Cytoscape apps such as EnrichmentMap, and AutoAnnotate.
+I learned how to run a GSEA using their GUI, while also learning how to navigate through Cytoscape and Cytoscape apps such as EnrichmentMap.
 
 <br>
 
