@@ -41,6 +41,28 @@ I watched the Week 10, 11, and 12 lecture recordings while going through their c
 : 3. Minimum geneset size of 15: Less than 15 will lead to unreliable and inaccurate results and possible noise in the data.
 : 4. Collapse/Remap to gene symbols to No_Collapse: No_Collapse was chosen due to the lack of a chip platform. Rather, we want to use the data "as is" in the original format.
 
+<br><hr><br>
+
+; Network basic analysis
+: Node = gene, protein, or transcript
+: Edge = genetic interaction, PPI, coexpression, metabolic reaction, etc.
+
+; Cytoscape
+: Network visualization and analysis, allowing for manipulation of networks, filter/query, automatic layout, and network import.
+
+; EnrichmentMap
+: A Cytoscape app that translates enrichment results from GSEA and g:Profiler.
+: Requires enrichment file, which is a table containing genesets with associated statistics.
+: Node = pathway or gene set
+: Edge = similarity between 2 genesets/pathways. Genes the sets have in common.
+: 3 different types of mapping: Default, mapping, and bypass.
+
+; EnrichmentMap styles
+: Size of node: Corresponds to size of geneset.
+: Colour of node: Corresponds to phenotype and pval.
+: Label of node: Corresponds to geneset description.
+: Thickness of edge: Corresponds to overlap statistic. More genes 2 nodes have in common = thicker the edge.
+
 <br>
 
 == Conclusion and outlook ==
