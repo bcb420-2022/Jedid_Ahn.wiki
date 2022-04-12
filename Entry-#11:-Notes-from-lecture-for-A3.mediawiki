@@ -15,7 +15,8 @@ I watched the Week 10, 11, and 12 lecture recordings while going through their c
 
 == Results ==
 ; GSEA Input
-1. Requires GO biological pathways file, which can be downloaded using the following code.
+: 1. Ranked gene list, which was calculated as -log10(pval) * sign(logFC)
+: 2. Requires GO biological pathways file, which can be downloaded using the following code.
 
  data_dir <- paste0(getwd(), "/")
  gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
@@ -35,7 +36,10 @@ I watched the Week 10, 11, and 12 lecture recordings while going through their c
 <br>
 
 ; GSEA parameters
-: 
+: 1. Gene set permutation of 1000: As per the lecture, permutation shuffles the genes associated with a gene set and will do n number of randomizations and calculate ES for each randomization. The default value of 1000 was chosen as it allows for enough randomizations to stabilize p-values while maintaining a reasonable runtime.
+: 2. Maximum geneset size of 200: More than 200 will only increase the runtime of the analysis while decreasing accuracy.
+: 3. Minimum geneset size of 15: Less than 15 will lead to unreliable and inaccurate results and possible noise in the data.
+: 4. Collapse/Remap to gene symbols to No_Collapse: No_Collapse was chosen due to the lack of a chip platform. Rather, we want to use the data "as is" in the original format.
 
 <br>
 
