@@ -63,7 +63,26 @@ I watched the Week 10, 11, and 12 lecture recordings while going through their c
 : Label of node: Corresponds to geneset description.
 : Thickness of edge: Corresponds to overlap statistic. More genes 2 nodes have in common = thicker the edge.
 
-<br>
+<br><hr><br>
+
+; Post analysis tests
+: 1. Mann Whitley = Wilcoxon rank sum test
+: 2. Hypergeometric: Ranks are irrelevant
+: 3. Overlap: Number of genes in overlap
+
+; Transcription factors signature set
+: MSigDB human transcription factors was used as the signature set, downloaded from https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_April_01_2022_symbol.gmt
+: The gmt file was filtered to only include gene sets containing one of the 4 transcription factors: <b>T-bet/TBX21</b> for TH1, <b>GATA3</b> for TH2, <b>ROR-γt/RORC</b> and <b>BATF</b> for TH17.
+ library(ActivePathways)
+ gmt_tf <- ActivePathways::read.GMT("data/Human_TranscriptionFactors_MSigdb_April_01_2022_symbol.gmt")
+ genes_tf <- sapply(gmt_tf, function(x) x$genes)
+ TBX21 <- which(unlist(lapply(genes_tf, function(x) any(x == "TBX21"))))
+ GATA3 <- which(unlist(lapply(genes_tf, function(x) any(x == "GATA3"))))
+ RORC <- which(unlist(lapply(genes_tf, function(x) any(x == "RORC"))))
+ BATF <- which(unlist(lapply(genes_tf, function(x) any(x == "BATF"))))
+ interested_tf <- sort(unique(c(TBX21, GATA3, RORC, BATF)))
+ gmt_tf_sub <- gmt_tf[interested_tf]
+ write.GMT(gmt_tf_sub, "Human_TranscriptionFactors_MSigdb_April_01_2022_symbol_subset.gmt")
 
 == Conclusion and outlook ==
 
